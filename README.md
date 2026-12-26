@@ -21,6 +21,12 @@ Ob du meine Bestellung sehen darfst, musste ich ihm sagen. Heute kann ich dazu a
     <em>Symfony-Anwendungen entwickeln, testen und zuverlässig betreiben</em><br><br>
     Bei 99.99 Franken kostet der Versand neun Franken. Bei 100.01 ist er gratis. Beide Tests sind grün. Was zahlt die Kundin bei genau 100 Franken?</td>
   </tr>
+  <tr>
+    <td width="124" align="center"><a href="https://www.amazon.com/dp/B0HXWYJWVX"><img src="assets/pragmatic-php.jpg" width="96" alt="Pragmatic PHP book cover, first English edition"></a></td>
+    <td><strong><a href="https://www.amazon.com/dp/B0HXWYJWVX">Pragmatic PHP</a></strong> · English Kindle edition · <a href="https://www.amazon.com/dp/B0HXWYJWVX">Amazon.com</a> / <a href="https://www.amazon.de/dp/B0HXWYJWVX">Amazon.de</a><br>
+    <em>Building, Testing, and Running Reliable Symfony Applications</em><br><br>
+    My test passed. The customer got exactly one confirmation email. Then she placed a second order. Still exactly one.</td>
+  </tr>
 </table>
 
 **Lachen. Lernen. Leisten.**
