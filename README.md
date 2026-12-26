@@ -6,32 +6,6 @@ Schon vor den KI-Agenten habe ich mir Tests schreiben lassen. Der Kollege hiess 
 
 Ob du meine Bestellung sehen darfst, musste ich ihm sagen. Heute kann ich dazu auch einen KI-Agenten fragen. Gelegentlich vermisse ich die Zurückhaltung meines Generators.
 
-## Wie oft kannst du ein T-Shirt deaktivieren?
-
-Ich deaktiviere im Webshop das blaue T-Shirt in Grösse M. Meine Kollegin kommt vom Kaffee zurück und klickt ebenfalls auf «Deaktivieren». Wie oft soll der Shop `AvailabilityChanged` melden?
-
-Für solche Geschäftsregeln entwickle ich meine eigene Sprache. Sie heisst Soul.
-
-[Regel in Soul](https://github.com/benblub/nach-dem-prompt/blob/main/produkt.soul) · [Von Hand geschriebene PHP-Fassung](https://github.com/benblub/nach-dem-prompt/blob/main/verfuegbarkeit.php) · [Neun Tests](https://github.com/benblub/nach-dem-prompt/blob/main/test.php)
-
-<details>
-<summary>Selber ausprobieren und die Auflösung lesen</summary>
-
-Du brauchst Git und PHP ab 8.2.
-
-```sh
-git clone https://github.com/benblub/nach-dem-prompt.git
-cd nach-dem-prompt
-php beispiel.php tests/catalog-allowed.json --zweimal
-php test.php
-```
-
-Im Beispiel schickt dasselbe Konto beide Aufträge ab. Der Shop nimmt beide an. Die Verfügbarkeit ändert sich nur beim ersten Klick. Deshalb gibt es **ein Ereignis**.
-
-Und wenn die Kollegin während der Kaffeepause ihre Berechtigung verloren hat? [Probier es mit einer anderen Rolle aus.](https://github.com/benblub/nach-dem-prompt#die-kollegin-kommt-vom-kaffee-zurück)
-
-</details>
-
 ## Meine Bücher
 
 <table>
